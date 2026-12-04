@@ -1,0 +1,4 @@
+# Adobo
+toyo
+suka
+manok
