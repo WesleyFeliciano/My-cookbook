@@ -1,4 +1,4 @@
 # Adobo
 toyo
 suka
-manok
+pork
